@@ -1,6 +1,6 @@
 Welcome to the HUI wiki!
 
-![](https://github.com/himsystem/Boold-Of-Death_S-4.27/blob/7921c79dae0d436965dcfb1723516c6ce0342bcf/images/cover.PNG)Welcome to the BooldOfDeath_S-4.27 wiki!
+![](https://github.com/himsystem/HUI/blob/1940c4163d2955c9cbb1de2b396dce98f264d1de/images/HUI_1.PNG)
 
 youtube tutorial and demostration website
 https://www.youtube.com/channel/UC9ojgoGQPnXYW1ztCH1yBIQ
